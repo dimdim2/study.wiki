@@ -5,10 +5,4 @@ _**Guide**_
 * [[[Angular2] Displaying Data]]
 * [[[Angular2] Input]]
 * [[[Angular2] Forms]]
-<br>
-
-_**Tutorial**_
-* [[[Angular2] Tutorial-2]]
-* [[[Angular2] Tutorial-3]]
-* [[[Angular2] Tutorial-4]]
-* [[[Angular2] Tutorial-5]]
+* [[[Angular2] Dependency Injection]]
