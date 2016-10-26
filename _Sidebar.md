@@ -6,3 +6,4 @@ _**Guide**_
 * [[[Angular2] Input]]
 * [[[Angular2] Forms]]
 * [[[Angular2] Dependency Injection]]
+* [[[Angular2] Template Syntax]]
