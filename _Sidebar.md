@@ -7,3 +7,4 @@ _**Guide**_
 * [[[Angular2] Forms]]
 * [[[Angular2] Dependency Injection]]
 * [[[Angular2] Template Syntax]]
+* [[[Angular2] Hierarchical Injectors]]
