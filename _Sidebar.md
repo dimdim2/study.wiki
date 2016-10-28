@@ -9,3 +9,4 @@ _**Guide**_
 * [[[Angular2] Template Syntax]]
 * [[[Angular2] Hierarchical Injectors]]
 * [[[Angular2] Attribute Directives]]
+* [[[Angular2] Angular Modules]]
