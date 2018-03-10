@@ -1,7 +1,7 @@
 ## Angular2
 
 _**Guide**_
-* [[[Angular2] Architecture Overview]]
+* [[Angular2] Architecture Overview]
 * [[[Angular2] Displaying Data]]
 * [[[Angular2] Input]]
 * [[[Angular2] Forms]]
