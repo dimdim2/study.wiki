@@ -1,8 +1,7 @@
 ## Angular2
 
 _**Guide**_
-* [https://github.com/dimdim2/study/wiki/%5BAngular2%5D-Angular-Modules]([Angular2] Angular Modules)
-* [[Angular2] Angular Modules]
+* [[Angular2] Angular Modules] (https://github.com/dimdim2/study/wiki/%5BAngular2%5D-Angular-Modules)
 * [[Angular2] Architecture Overview]
 * [[[Angular2] Displaying Data]]
 * [[[Angular2] Input]]
