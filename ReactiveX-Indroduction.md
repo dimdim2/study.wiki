@@ -15,6 +15,7 @@
 ### Observables Are Flexible
 - ReactiveX의 Overvable은 단건의 이벤트(데이터) 뿐만 아니라 순차적인 이벤트(데이터) 스트림도 처리할 수 있다. 
 - Observable은 sync/pull 에 대한 async/push의 쌍대(dual)이다?? (수학적인 대칭관계를 말하는건가??????????)
+
 |event | Iterable (pull) | Observable (push) |
 |------|-----------------|-------------------|
 |retrieve data | T next() | onNext(T)|
@@ -49,6 +50,7 @@ public Observable<data> getData();
   - 반면, Obervable은 producer가 데이터를 consumer 에게 push 하면, 그때 그때 전달된 데이터를 처리한다.
 
 - Iterable 과 Observable 비교 예제 코드
+![](https://lh4.googleusercontent.com/BeOSyD8sPaIEO7Kd9mp1tHlwLZo8WJ0vQzO_qerZBhPeV7b6Q6NENvW9QsU7uVIaRVeup7SchIwbRQ=w1440-h1110)
 
 - Observable은 GOF의 Observer 패턴에 두가지 기능(semantic)을 추가하여, Iterable 타입과 매칭된다. 
   - producer가 데이터(이벤트) 스트림의 끝을 알려서 consumer가 처리할 수 있게 하였다. 
