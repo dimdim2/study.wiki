@@ -39,7 +39,7 @@ public Observable<data> getData();
 - Future.get 메소드의 비율성을 callback을 이용하여 해결할 수 있지만, 좀 구리구리하다. (ps. Promise / CompletableFuture는 나름 괜찮은데...)
 
 ### ReactiveX Is a Polyglot Implementation
-- 그래 니 똥꼬 굵다!
+- 그래 니 똥 굵다!
 <br>
 
 # Reactive Programming
